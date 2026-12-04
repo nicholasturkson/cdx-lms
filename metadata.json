@@ -1,0 +1,6 @@
+{
+  "name": "Codex LMS",
+  "description": "Offline-resilient school management and learning platform for Ghanaian schools (KG, Primary, JHS, SHS) with MoMo fee reconciliation, auto-branding, and configurable grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

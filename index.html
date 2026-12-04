@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex LMS — Ghanaian School Management & Learning Platform</title>
+    <meta
+      name="description"
+      content="Fast, offline-resilient school management and learning platform for Ghanaian KG, Primary, JHS, and SHS schools with MoMo reconciliation and configurable report cards."
+    />
+    <meta property="og:title" content="Codex LMS — Ghanaian School Management & Learning Platform" />
+    <meta
+      property="og:description"
+      content="Fast, offline-resilient school management and learning platform for Ghanaian KG, Primary, JHS, and SHS schools with MoMo reconciliation and configurable report cards."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1D4ED8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Codex LMS" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/Codex_Logo_91788357.png" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/Codex_Logo_91788357.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        if (localStorage.getItem('codex_interface_tone') === 'obsidian') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[var(--ui-bg)] text-[var(--ui-text)] antialiased selection:bg-blue-700 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

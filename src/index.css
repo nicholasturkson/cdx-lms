@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --ui-bg: #F3F6FC;
+  --ui-surface: #FFFFFF;
+  --ui-surface-subtle: #EAEFF8;
+  --ui-border: #D9E2F0;
+  --ui-text: #0B1221;
+  --ui-text-muted: #475569;
+  --ui-accent: #1D4ED8;
+  --ui-accent-hover: #1E40AF;
+  --ui-accent-link: #1D4ED8;
+  --ui-accent-soft: #E0EAFF;
+  --ui-warm: #D97706;
+
+  /* Global interactive control accents mapped strictly to the interface tone */
+  --brand-primary: #1D4ED8;
+  --brand-primary-hover: #1E40AF;
+  --brand-primary-text: #FFFFFF;
+  --brand-secondary: #D97706;
+  --brand-surface: #E0EAFF;
+  --brand-border: #BFDBFE;
+  --brand-cta-bg: #1D4ED8;
+  --brand-cta-text: #FFFFFF;
+
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Public Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+.dark {
+  color-scheme: dark;
+  --ui-bg: #070B14;
+  --ui-surface: #0F172A;
+  --ui-surface-subtle: #182338;
+  --ui-border: #24324D;
+  --ui-text: #F8FAFC;
+  --ui-text-muted: #94A3B8;
+  --ui-accent: #2563EB;
+  --ui-accent-hover: #1D4ED8;
+  --ui-accent-link: #60A5FA;
+  --ui-accent-soft: rgba(37, 99, 235, 0.22);
+  --ui-warm: #FBBF24;
+
+  --brand-primary: #2563EB;
+  --brand-primary-hover: #1D4ED8;
+  --brand-primary-text: #FFFFFF;
+  --brand-secondary: #FBBF24;
+  --brand-surface: rgba(37, 99, 235, 0.22);
+  --brand-border: #1E3A8A;
+  --brand-cta-bg: #2563EB;
+  --brand-cta-text: #FFFFFF;
+}
+
+body {
+  background-color: var(--ui-bg);
+  color: var(--ui-text);
+  font-family: var(--font-body);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.dark body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono, .tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+}
